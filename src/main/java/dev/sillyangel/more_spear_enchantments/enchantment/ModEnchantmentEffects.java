@@ -26,5 +26,7 @@ public class ModEnchantmentEffects {
             ENCHANTMENT_ENTITY_EFFECTS.register("vampiric", () -> VampiricEnchantmentEffect.CODEC);
     public static final RegistryObject<MapCodec<ExplosiveEnchantmentEffect>> EXPLOSIVE =
             ENCHANTMENT_ENTITY_EFFECTS.register("explosive", () -> ExplosiveEnchantmentEffect.CODEC);
+    public static final RegistryObject<MapCodec<OverrunEnchantmentEffect>> OVERRUN =
+            ENCHANTMENT_ENTITY_EFFECTS.register("overrun", () -> OverrunEnchantmentEffect.CODEC);
 }
 
